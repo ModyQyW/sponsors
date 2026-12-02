@@ -14,6 +14,14 @@ text {
   font-weight: 500;
   font-size: 20px;
 }
+@media (prefers-color-scheme: dark) {
+  text {
+    fill: #999999;
+  }
+  .sponsorkit-name {
+    fill: #e8e8e8;
+  }
+}
 </style>
 <text x="400" y="40" text-anchor="middle" class="sponsorkit-tier-title">Gold Sponsors</text><a class="sponsorkit-link" target="_blank" id="h7ml">
   <text x="400" y="173" text-anchor="middle" class="sponsorkit-name" fill="currentColor">T</text>
