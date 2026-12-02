@@ -60,6 +60,7 @@ const config: SponsorkitConfig = {
     },
   ],
   fallbackAvatar: "https://picsum.photos/256/256",
+  formats: ['json', 'svg', 'png', 'webp'],
 };
 
 let providers: Provider[];

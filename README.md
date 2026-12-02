@@ -76,29 +76,8 @@ Your sponsorship means a lot to me, it will help me to actively maintain my proj
   <tr>
     <th colspan="8">
       <p>
-        <a href="https://open.cherryin.ai/register?aff=GJ8D" target="_blank">
-          <img src="https://cdn.cherryin.ai/2025/10/cherryin-logo-eFbieM7.png" height="32px" style="vertical-align: middle; margin-right: 8px;" />
-          CherryIN
-        </a>
-      </p>
-      <p style="font-weight: 400; color: #666; margin: 0; font-size: 14px;">统一的大模型接口网关</p>
-    </th>
-  </tr>
-  <tr>
-    <th colspan="8">
-      <p>
-        <a href="https://zeabur.com/referral?referralCode=ModyQyW" target="_blank">
-          <img src="https://raw.githubusercontent.com/zeabur/zeabur/refs/heads/main/docs/public/logo_b.svg" width="64px" style="vertical-align: middle; margin-right: 8px;" />
-          Zeabur
-        </a>
-      </p>
-      <p style="font-weight: 400; color: #666; margin: 0; font-size: 14px;">轻松部署，无限扩展</p>
-    </th>
-  </tr>
-  <tr>
-    <th colspan="8">
-      <p>
         <a href="https://aicentos.com/sign-up?aff=mgM8" target="_blank">
+          <img src="https://img.cdn1.vip/i/6a4876e9b70e0_1783133929.png" width="32px" style="vertical-align: middle; margin-right: 8px;" />
           aicentos
         </a>
       </p>

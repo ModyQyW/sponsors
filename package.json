@@ -23,11 +23,11 @@
     "type-check": "tsc --noEmit"
   },
   "devDependencies": {
-    "@tsconfig/node24": "^24.0.4",
-    "@types/node": "^24.13.3",
+    "@tsconfig/node26": "^26.0.2",
+    "@types/node": "^26.6.11",
     "consola": "^3.4.2",
-    "sponsorkit": "^17.1.1",
-    "typescript": "^6.0.3"
+    "sponsorkit": "^19.0.0",
+    "typescript": "^7.0.2"
   },
-  "packageManager": "pnpm@10.34.5"
+  "packageManager": "pnpm@12.25.1"
 }

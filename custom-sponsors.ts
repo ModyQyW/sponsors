@@ -183,7 +183,7 @@ const sponsors: Sponsorship[] = [
       name: "T",
       avatarUrl: "https://avatars.githubusercontent.com/u/55233292",
     },
-    monthlyDollars: convertCNYToUSD(256 + 100 + 200),
+    monthlyDollars: convertCNYToUSD(256 + 100 + 200 + 3),
     privacyLevel: "PUBLIC",
     tierName: "WeChat",
     createdAt: "2026-05-13T00:50:00+08:00",
