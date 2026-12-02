@@ -226,7 +226,7 @@ const sponsors: Sponsorship[] = [
       login: "twohair",
       name: "twohair",
       avatarUrl: "https://avatars.githubusercontent.com/u/71372667",
-      linkUrl: "https://github.com/twohari",
+      linkUrl: "https://github.com/twohair",
     },
     monthlyDollars: convertCNYToUSD(8),
     privacyLevel: "PUBLIC",
